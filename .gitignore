@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+arduino_secrets.h
+*.pt
+*.onnx
+*.toml
+*.zip
+build/
+dist/
+*.pem
+*.key
+Arduino15/
+manifest.json
+.DS_Store
